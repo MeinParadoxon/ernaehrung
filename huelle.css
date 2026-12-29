@@ -8,3 +8,9 @@
 #h-leiste{font:.85rem/1.5 system-ui,sans-serif;background:#fff3d6;color:#4a3800;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom))}
 #h-leiste button{font:inherit;min-height:2.4rem;margin:.3rem .5rem 0 0}
 @media print{#h-leiste{display:none}}
+#h-leiste [hidden]{display:none}
+#h-hinweis{font-weight:600}
+#h-dialog{font:1rem/1.5 system-ui,sans-serif;width:min(34rem,94vw);box-sizing:border-box;padding:1.2rem;border:1px solid #888;border-radius:.6rem;background:#fff;color:#111}
+#h-dialog label{display:block;margin:.6rem 0}
+#h-dialog input{display:block;width:100%;box-sizing:border-box;font:inherit;padding:.5rem}
+#h-dialog button{font:inherit;min-height:2.6rem;padding:0 1rem}
