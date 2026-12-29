@@ -1,0 +1,5 @@
+Pyodide 314.0.8 (Python als WebAssembly), unverändert übernommen von
+https://cdn.jsdelivr.net/pyodide/v314.0.8/full/
+Lizenz: Mozilla Public License 2.0, https://github.com/pyodide/pyodide/blob/314.0.8/LICENSE
+Quelltext: https://github.com/pyodide/pyodide/tree/314.0.8
+Enthält Python (PSF License), https://docs.python.org/3/license.html
