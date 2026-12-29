@@ -122,8 +122,8 @@ function einrichtenZeigen() {
 function leiste(dauer, dauerhaft, offline, z) {
   const l = document.createElement("footer"); l.id = "h-leiste";
   const t = document.createElement("div");
-  t.textContent = `Probe-App · Start in ${dauer.toFixed(1).replace(".", ",")} s · ` + (z.an ? "Einträge verschlüsselt im Archiv" : "Einträge nur auf diesem Gerät") +
-    (dauerhaft ? "" : " (der Browser kann sie bei Platzmangel löschen)") + (offline ? " · läuft auch ohne Internet" : " · Start braucht Internet") + " · bitte keine echten Daten";
+  t.textContent = `Start in ${dauer.toFixed(1).replace(".", ",")} s · ` + (z.an ? "Einträge verschlüsselt im Archiv" : "Einträge nur auf diesem Gerät") +
+    (dauerhaft ? "" : " (der Browser kann sie bei Platzmangel löschen)") + (offline ? " · läuft auch ohne Internet" : " · Start braucht Internet") + (z.an ? "" : " · Beispielprofil: Richte zuerst den Abgleich ein, dann kommen deine eigenen Daten");
   const knopf = (text, tun) => { const b = document.createElement("button"); b.type = "button"; b.textContent = text; b.onclick = tun; l.append(b); return b; };
   const zeile = (id, rolle) => { const p = document.createElement("div"); p.id = id; p.setAttribute("role", rolle); l.append(p); return p; };
   l.append(t); zeile("h-abgleich", "status"); zeile("h-hinweis", "alert").hidden = true;
@@ -132,13 +132,13 @@ function leiste(dauer, dauerhaft, offline, z) {
     knopf("Jetzt abgleichen", abgleichen);
   } else knopf("Abgleich einrichten", einrichtenZeigen);
   knopf("Neues Paket laden", async () => {
-    if (!confirm("Programmpaket austauschen? Deine Probe-Einträge bleiben erhalten.")) return;
+    if (!confirm("Programmpaket austauschen? Deine Einträge bleiben erhalten.")) return;
     await SPEICHER.paketLeeren(); location.reload();
   });
   knopf("Dieses Gerät zurücksetzen", async () => {
     const o = (await kernAnfrage("zustand", {})).offen;
     if (!confirm((z.an ? "Einträge und Zugang auf diesem Gerät löschen? Das Archiv bleibt unverändert."
-      + (o ? ` ${o} noch nicht hochgeladene Einträge gehen verloren.` : "") : "Alle Probe-Einträge auf diesem Gerät löschen?") + " Das lässt sich nicht rückgängig machen.")) return;
+      + (o ? ` ${o} noch nicht hochgeladene Einträge gehen verloren.` : "") : "Alle Einträge auf diesem Gerät löschen?") + " Das lässt sich nicht rückgängig machen.")) return;
     kern.terminate(); await SPEICHER.zuruecksetzen(); location.reload();
   });
   document.body.append(l);

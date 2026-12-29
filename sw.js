@@ -1,5 +1,5 @@
 // Offline-Teil: legt Hülle und Python einmal auf dem Gerät ab und liefert sie danach von dort (auch ohne Netz).
-const STAND = "ernaehrung-4186c0e9d4b8";          // setzt skripte/handy_paket.py: neuer Stand = neue Ablage
+const STAND = "ernaehrung-4e3b784c61f3";          // setzt skripte/handy_paket.py: neuer Stand = neue Ablage
 const HUELLE = ["./", "huelle.css", "huelle.js", "speicher.js", "rechner.js", "archiv.js", "manifest.webmanifest", "symbol-192.png", "symbol-512.png"];
 const PY = new URL("python/", self.location).href;
 const PYTHON = "pyodide-314.0.8-eigen";              // eigene Ablage, damit ein neuer Hüllen-Stand Python nicht neu lädt
