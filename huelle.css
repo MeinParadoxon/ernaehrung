@@ -1,0 +1,10 @@
+#huelle{max-width:34rem;margin:0 auto;padding:2rem 1.2rem;font:1rem/1.5 system-ui,sans-serif}
+#huelle h1{font-size:1.4rem}
+#huelle [hidden]{display:none}
+.h-probe{background:#fff3d6;color:#4a3800;padding:.6rem .8rem;border-radius:.4rem}
+.h-knopf{margin:.3rem .5rem .3rem 0;display:inline-block;background:#2f6b4f;color:#fff;border:0;border-radius:.4rem;padding:.8rem 1.2rem;font:inherit;cursor:pointer}
+.h-knopf:focus-within,.h-knopf:focus-visible{outline:3px solid #111;outline-offset:2px}
+.h-knopf input{position:absolute;opacity:0;width:1px;height:1px}
+#h-leiste{font:.85rem/1.5 system-ui,sans-serif;background:#fff3d6;color:#4a3800;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom))}
+#h-leiste button{font:inherit;min-height:2.4rem;margin:.3rem .5rem 0 0}
+@media print{#h-leiste{display:none}}

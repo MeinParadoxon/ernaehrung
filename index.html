@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; worker-src 'self' https://cdn.jsdelivr.net/pyodide/v314.0.8/full/; form-action 'none'; base-uri 'none'">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2f6b4f">
+<title>Ernährung & Gesundheit – Probe</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="symbol-192.png">
+<link rel="apple-touch-icon" href="symbol-192.png">
+<link rel="stylesheet" href="huelle.css">
+</head>
+<body>
+<main id="huelle">
+  <h1>Ernährung &amp; Gesundheit</h1>
+  <p class="h-probe">Probe-App: bitte noch keine echten Daten eintragen.</p>
+  <p id="h-stand" role="status">Einen Moment …</p>
+  <section id="h-paket" hidden>
+    <p id="h-fehlt">Auf diesem Gerät fehlt noch das Programmpaket. Es liegt in deinem OneDrive im Projektordner unter
+      <b>handy_ausgabe</b> und heißt <b>ernaehrung_probe.zip</b>. Bitte nicht entpacken.</p>
+    <label class="h-knopf">Paket auswählen<input id="h-datei" type="file" accept=".zip,application/zip"></label>
+  </section>
+  <button id="h-nochmal" class="h-knopf" hidden>Erneut versuchen</button>
+</main>
+<script src="speicher.js"></script>
+<script src="huelle.js"></script>
+</body>
+</html>
